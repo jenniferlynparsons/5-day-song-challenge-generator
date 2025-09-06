@@ -1,0 +1,25 @@
+=== ANNOUNCEMENT POST ===
+
+Hi music club! I'm going to run our 5 day song challenge next week (09/08-09/12)! 
+
+The rules are simple: 
+
+There's a topic for each day. In that topic's thread, post a [song.link](https://odesli.co/) to your choice of song that fits the theme. 
+
+Songs will be added to a playlist so everyone can listen along. I break the songs up into playlists for each day/theme as well. Spotify users, don't forget you can exclude the list from your taste profile!
+
+Here's this round's themes so you can all start thinking about them, but save them until next week!
+
+Monday - a song that represents 'it's not a phase'
+Tuesday - a song you'd dedicate to yourself
+Wednesday - a song that makes you want to learn an instrument
+Thursday - a song you'd play as a DJ but would make the crowd go 'Huh?'
+Friday - a song to play while driving
+
+=== SLACK REMINDER COMMANDS ===
+
+/remind #hobby-music "Today's song topic: a song that represents 'it's not a phase' 🧵" at 09:00am on 2025-09-08
+/remind #hobby-music "Today's song topic: a song you'd dedicate to yourself 🧵" at 09:00am on 2025-09-09
+/remind #hobby-music "Today's song topic: a song that makes you want to learn an instrument 🧵" at 09:00am on 2025-09-10
+/remind #hobby-music "Today's song topic: a song you'd play as a DJ but would make the crowd go 'Huh?' 🧵" at 09:00am on 2025-09-11
+/remind #hobby-music "Today's song topic: a song to play while driving 🧵" at 09:00am on 2025-09-12
